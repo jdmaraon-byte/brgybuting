@@ -73,7 +73,7 @@ try{
        
         if($row_official['image'] != '' || $row_official['image'] != null){
 
-          $official_image = '<img src="'.$row_official['image_path'].'" class="img-thumbnail bg-white border-0" id="barangay_official" alt="official">';
+          $official_image = '<img src="../assets/logo/butinglogo.png" class="img-thumbnail bg-white border-0" id="barangay_official" alt="official">';
         }else{
           $official_image = '<img src="../assets/dist/img/image.png" class="img-thumbnail bg-white border-0" id="barangay_official" alt="official">';
         }
@@ -138,7 +138,7 @@ try{
       width:auto;
       max-width:500px;
     }
-    #maynila{
+    #pasig{
       height: 200px;
       width:auto;
       max-width:500px;
@@ -200,11 +200,11 @@ if($count_official != 0){
                  OFFICE OF THE BARANGAY CHAIRMAN
   </div>
   <div >
-  <img src="../assets/logo/maynila.png" class="img-circle" id="maynila" alt="logo">
+  <img src="..\assets\logo\Pasig_Logo.png" class="img-circle" id="pasig" alt="logo">
   </div>
 </div>
 
-<hr style="height: 10px; background-color: skyblue;">
+<hr style="height: 10px; background-color: #CE8E15;">
     <br>
     <br>
   

@@ -189,83 +189,106 @@ try{
   <link rel="stylesheet" href="../assets/plugins/select2/css/select2.min.css">
   <link rel="stylesheet" href="../assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css">
   <style>
-    .dark-mode .select2-selection{
+    .content-wrapper {
+      background: transparent !important;
+      background-color: transparent !important;
+      min-height: 100vh;
+      margin-left: 250px;
+      /* keeps content aligned next to sidebar */
+      transition: margin-left 0.3s ease;
+    }
+
+    .content-wrapper {
+      color: #ffffff;
+      /* or any color you like */
+    }
+
+ body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url("../assets/logo/butingbg.jpg") no-repeat center center fixed;
+      background-size: cover;
+      background-position: center;
+      opacity: 0.8;
+      /* adjust opacity here (0.1–0.9) */
+      z-index: -1;
+    }
+
+    .main-sidebar {
+      background: rgba(0, 0, 0, 0.7) !important;
+      /* optional: semi-transparent sidebar */
+    }
+
+    .input-group-text.bg-custom {
+      background-color: #CE8E15;
+      color: white;
+    }
+
+    .dark-mode .select2-selection {
       background-color: #343a40;
-        border-color: #6c757d;
+      border-color: #6c757d;
     }
-    
-    .modal-body{
-        height: 80vh;
-        overflow-y: auto;
+
+    .modal-body {
+      height: 80vh;
+      overflow-y: auto;
     }
+
     .modal-body::-webkit-scrollbar {
-        width: 5px;
-    }                                                    
-                            
+      width: 5px;
+    }
+
     .modal-body::-webkit-scrollbar-thumb {
-        background: #6c757d; 
-        --webkit-box-shadow: inset 0 0 6px #6c757d; 
+      background: #6c757d;
+      --webkit-box-shadow: inset 0 0 6px #6c757d;
     }
+
     .modal-body::-webkit-scrollbar-thumb:window-inactive {
-      background: #6c757d; 
+      background: #6c757d;
     }
-  
+
     .dataTables_wrapper .dataTables_paginate .page-link {
-      
+
       border: none;
-  }
-  .dataTables_wrapper .dataTables_paginate .page-item .page-link{
-      color: #fff ;
-      border-color: transparent;
-      
-      
     }
- 
-  .dataTables_wrapper .dataTables_paginate .page-item.active .page-link{
-      color: #fff ;
+
+    .dataTables_wrapper .dataTables_paginate .page-item .page-link {
+      color: #fff;
+      border-color: transparent;
+
+
+    }
+
+    .dataTables_wrapper .dataTables_paginate .page-item.active .page-link {
+      color: #fff;
       border: transparent;
       background: none;
       font-weight: bold;
       background-color: #000;
     }
-  .page-link:focus{
- 
-    outline:0;
-    -webkit-box-shadow:none;
-    box-shadow:none;
- 
-  }
 
+    .page-link:focus {
 
+      outline: 0;
+      -webkit-box-shadow: none;
+      box-shadow: none;
 
- 
-  .dataTables_length span{
-    color: #fff;
-    font-weight: 500; 
-  }
-
-  .last:after{
-    display:none;
-    width: 70px;
-    background-color: black;
-    color: #fff;
-    text-align: center;
-    border-radius: 6px;
-    padding: 5px 0;
-    position: absolute;
-    font-size: 10px;
-    z-index: 1;
-    margin-left: -20px;
-  }
-    .last:hover:after{
-        display: block;
     }
-    .last:after{
-        content: "Last Page";
-    } 
 
-    .first:after{
-      display:none;
+
+
+
+    .dataTables_length span {
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .last:after {
+      display: none;
       width: 70px;
       background-color: black;
       color: #fff;
@@ -276,20 +299,18 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .first:hover:after{
-        display: block;
     }
-    .first:after{
-        content: "First Page";
-    } 
 
-    .last:after{
-        content: "Last Page";
-    } 
+    .last:hover:after {
+      display: block;
+    }
 
-    .next:after{
-      display:none;
+    .last:after {
+      content: "Last Page";
+    }
+
+    .first:after {
+      display: none;
       width: 70px;
       background-color: black;
       color: #fff;
@@ -300,16 +321,44 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .next:hover:after{
-        display: block;
     }
-    .next:after{
-        content: "Next Page";
-    } 
 
-    .previous:after{
-      display:none;
+    .first:hover:after {
+      display: block;
+    }
+
+    .first:after {
+      content: "First Page";
+    }
+
+    .last:after {
+      content: "Last Page";
+    }
+
+    .next:after {
+      display: none;
+      width: 70px;
+      background-color: black;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px 0;
+      position: absolute;
+      font-size: 10px;
+      z-index: 1;
+      margin-left: -20px;
+    }
+
+    .next:hover:after {
+      display: block;
+    }
+
+    .next:after {
+      content: "Next Page";
+    }
+
+    .previous:after {
+      display: none;
       width: 80px;
       background-color: black;
       color: #fff;
@@ -320,25 +369,28 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .previous:hover:after{
-        display: block;
     }
-    .previous:after{
-        content: "Previous Page";
-    } 
-    .dataTables_info{
+
+    .previous:hover:after {
+      display: block;
+    }
+
+    .previous:after {
+      content: "Previous Page";
+    }
+
+    .dataTables_info {
       font-size: 13px;
       margin-top: 8px;
       font-weight: 500;
       color: #fff;
     }
-    .dataTables_scrollHeadInner, .table{ 
+
+    .dataTables_scrollHeadInner,
+    .table {
       table-layout: auto;
-     width: 100% !important; 
+      width: 100% !important;
     }
-    
-     
 
 
   </style>
@@ -353,26 +405,12 @@ try{
   </div>
 
   <!-- Navbar -->
-  <nav class="main-header navbar navbar-expand navbar-dark">
-    <!-- Left navbar links -->
+    <nav class="main-header navbar navbar-expand-md" style="background-color: #CE8E15;"> <!-- Left navbar links -->
     <ul class="navbar-nav">
       <li class="nav-item">
         <h5><a class="nav-link text-white" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a></h5>
       </li>
-      <li class="nav-item d-none d-sm-inline-block" style="font-variant: small-caps;">
-        <h5 class="nav-link text-white" ><?= $barangay ?></h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $zone ?></h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $district ?></h5>
+     
       </li>
     </ul>
 
@@ -387,14 +425,14 @@ try{
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
           <a href="myProfile.php" class="dropdown-item">
             <!-- Message Start -->
-            <div class="media">
-              <?php 
-                if($user_image != '' || $user_image != null || !empty($user_image)){
-                  echo '<img src="../assets/dist/img/'.$user_image.'" class="img-size-50 mr-3 img-circle alt="User Image">';
-                }else{
-                  echo '<img src="../assets/dist/img/image.png" class="img-size-50 mr-3 img-circle alt="User Image">';
+               <div class="media">
+                <?php
+                if ($user_image != '' || $user_image != null || !empty($user_image)) {
+                  echo '<img src="../assets/logo/butinglogo.png" class="img-size-50 mr-3 img-circle alt="User Image">';
+                } else {
+                  echo '<img src="../assets/logo/butinglogo.png" class="img-size-50 mr-3 img-circle alt="User Image">';
                 }
-              ?>
+                ?>
             
               <div class="media-body">
                 <h3 class="dropdown-item-title py-3">
@@ -413,27 +451,27 @@ try{
   <!-- /.navbar -->
 
   <!-- Main Sidebar Container -->
-  <aside class="main-sidebar sidebar-dark-primary elevation-4 sidebar-no-expand">
-    <!-- Brand Logo -->
-    <a href="#" class="brand-link text-center">
-    <?php 
-        if($image != '' || $image != null || !empty($image)){
-          echo '<img src="'.$image_path.'" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
-        }else{
-          echo ' <img src="../assets//logo//logo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+    <!-- Main Sidebar Container -->
+    <aside class="main-sidebar sidebar-dark-primary elevation-4 sidebar-no-expand">
+      <!-- Brand Logo -->
+      <a href="#" class="brand-link text-center">
+        <?php
+        if ($image != '' || $image != null || !empty($image)) {
+          echo '<img src="../assets/logo/butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+        } else {
+          echo ' <img src="../assets/logo/butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
         }
 
-      ?>
-      <span class="brand-text font-weight-light"></span>
-    </a>
-
+        ?>
+        <span class="brand-text font-weight-light"></span>
+      </a>
     <!-- Sidebar -->
     <div class="sidebar">
     
 
     <div class="user-panel mt-3 pb-3 mb-3 d-flex">
         <div class="image">
-          <img src="../assets/dist/img/logo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
+          <img src="../assets/logo/butinglogo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
         </div>
         <div class="info text-center">
           <a href="#" class="d-block text-bold">OFFICIAL</a>
@@ -462,13 +500,13 @@ try{
              
               <li class="nav-item">
                 <a href="allOfficial.php" class="nav-link">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>List of Official</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="officialEndTerm.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Official End Term</p>
                 </a>
               </li>
@@ -485,19 +523,19 @@ try{
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="newResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>New Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="allResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>All Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="archiveResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Archive Residence</p>
                 </a>
               </li>
@@ -523,7 +561,7 @@ try{
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="usersResident.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Resident</p>
                 </a>
               </li>
@@ -589,17 +627,17 @@ try{
 
           
       <div class="card">
-              <div class="card-header border-transparent">
+              <div class="card-header border-transparent bg-indigo">
                 <h3 class="card-title">Resident Report</h3>
               </div>
               <!-- /.card-header -->
-              <div class="card-body ">
+            <div class="card-body" style="background-color: rgba(63, 93, 129, 1);">
               <form action="report.php" method="post">
                 <div class="row">
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">VOTERS</span>
+                        <span class="input-group-text bg-custom">VOTERS</span>
                       </div>
                         <select name="voters" id="voters" class="form-control">
                           <option value="">--SELECT VOTERS--</option>
@@ -612,7 +650,7 @@ try{
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">AGE</span>
+                        <span class="input-group-text bg-custom">AGE</span>
                       </div>
                           <input type="number" name="age" id="age" class="form-control" value="<?php if(isset($age)) echo $age; ?>"> 
                         </select>
@@ -621,7 +659,7 @@ try{
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">STATUS</span>
+                        <span class="input-group-text bg-custom">STATUS</span>
                       </div>
                         <select name="status" id="status" class="form-control">
                           <option value="">--SELECT STATUS--</option>
@@ -633,7 +671,7 @@ try{
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">PWD</span>
+                        <span class="input-group-text bg-custom">PWD</span>
                       </div>
                         <select name="pwd" id="pwd" class="form-control">
                           <option value="">--SELECT PWD--</option>
@@ -645,7 +683,7 @@ try{
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">SINGLE PARENT</span>
+                        <span class="input-group-text bg-custom">SINGLE PARENT</span>
                       </div>
                         <select name="single_parent" id="single_parent" class="form-control">
                           <option value="">--SELECT PARENT STATUS--</option>
@@ -659,7 +697,7 @@ try{
                   <div class="col-sm-4">
                     <div class="input-group mb-3">
                       <div class="input-group-prepend">
-                        <span class="input-group-text bg-indigo">SENIOR</span>
+                        <span class="input-group-text bg-custom">SENIOR</span>
                       </div>
                         <select name="senior" id="senior" class="form-control">
                           <option value="">--SELECT SENIOR--</option>
@@ -669,8 +707,8 @@ try{
                     </div>
                   </div>
                   <div class="col-sm-12 text-center ">
-                    <button type="submit" class="btn btn-flat bg-info px-3 elevation-3 text-white" name="submit" id="search"><i class="fas fa-filter"></i> FILTER</button>
-                    <a href="report.php" class="btn btn-flat btn-danger px-3 elevation-3" id="reset"><i class="fas fa-undo"></i> RESET</a>
+                    <button type="submit" class="btn btn-flat bg-yellow px-3 elevation-3 text-white" name="submit" id="search"><i class="fas fa-filter"></i> FILTER</button>
+                    <a href="report.php" class="btn btn-flat  px-3 elevation-3 text-white" style="background-color: #3F5D81;" id="reset"><i class="fas fa-undo"></i> RESET</a>
                   </div>
                   </form>
                 </div>
@@ -756,13 +794,10 @@ try{
  
 
   <!-- Main Footer -->
-  <footer class="main-footer">
-    <strong>Copyright &copy; <?php echo date("Y"); ?> - <?php echo date('Y', strtotime('+1 year'));  ?> </strong>
-    
-    <div class="float-right d-none d-sm-inline-block">
-    </div>
-  </footer>
-</div>
+ <footer class="main-footer" style="background-color: #3F5D81; color:white; text-align:left;">
+      <strong>
+        <center> © 2025 Barangay Buting</center>
+      </strong>
 
 
 

@@ -55,7 +55,7 @@ try{
     <div class="modal-content">
      
 
-      <div class="modal-body">
+      <div class="modal-body bg-white">
         <div class="container-fluid">
 
           <div class="row">

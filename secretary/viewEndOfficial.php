@@ -86,8 +86,55 @@ if(isset($_REQUEST['request'])){
   <link rel="stylesheet" href="../assets/plugins/select2/css/select2.min.css">
   <link rel="stylesheet" href="../assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css">
  
- 
- 
+   <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: url("../assets/logo/butingbg.jpg") no-repeat center center fixed;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+
+    #image_residence {
+      height: 120px;
+      width: auto;
+      max-width: 500px;
+    }
+
+    .iti__country-list {
+      background-color: #343a40;
+    }
+
+    .iti {
+      width: 100%;
+    }
+
+
+    .content-wrapper {
+      background: transparent !important;
+    }
+
+    .main-sidebar {
+      background: rgba(0, 0, 0, 0.7) !important;
+      /* optional: semi-transparent sidebar */
+    }
+
+    .card {
+      background-color: rgba(63, 93, 129, 1) !important;
+      /* light transparent cards */
+      border-radius: 10px;
+    }
+
+    .form-control,
+    select {
+      background-color: white !important;
+      color: black !important;
+    }
+  </style>
+
 </head>
 <body class="hold-transition dark-mode sidebar-mini   ">
 <div class="wrapper">
@@ -98,26 +145,14 @@ if(isset($_REQUEST['request'])){
   </div>
 
   <!-- Navbar -->
-  <nav class="main-header navbar navbar-expand navbar-dark">
+  <nav class="main-header navbar navbar-expand-md" style="background-color: #CE8E15;">
+        <!-- Left navbar links -->
     <!-- Left navbar links -->
     <ul class="navbar-nav">
       <li class="nav-item">
         <h5><a class="nav-link text-white" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a></h5>
       </li>
-      <li class="nav-item d-none d-sm-inline-block" style="font-variant: small-caps;">
-        <h5 class="nav-link text-white" ><?= $barangay ?></h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $zone ?></h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $district ?></h5>
+      
       </li>
     </ul>
 
@@ -132,15 +167,14 @@ if(isset($_REQUEST['request'])){
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
           <a href="#" class="dropdown-item">
             <!-- Message Start -->
-            <div class="media">
-              <?php 
-                if($user_image != '' || $user_image != null || !empty($user_image)){
-                  echo '<img src="../assets/dist/img/'.$user_image.'" class="img-size-50 mr-3 img-circle alt="User Image">';
-                }else{
-                  echo '<img src="../assets/dist/img/image.png" class="img-size-50 mr-3 img-circle alt="User Image">';
+             <div class="media">
+                <?php
+                if ($user_image != '' || $user_image != null || !empty($user_image)) {
+                  echo '<img src=" ..\assets\logo\butinglogo.png " class="img-size-50 mr-3 img-circle alt="User Image">';
+                } else {
+                  echo '<img src="..\assets\logo\butinglogo.png " class="img-size-50 mr-3 img-circle alt="User Image">';
                 }
-              ?>
-            
+                ?>
               <div class="media-body">
                 <h3 class="dropdown-item-title py-3">
                   <?= ucfirst($first_name_user) .' '. ucfirst($last_name_user) ?>
@@ -163,9 +197,9 @@ if(isset($_REQUEST['request'])){
     <a href="#" class="brand-link text-center">
     <?php 
         if($image != '' || $image != null || !empty($image)){
-          echo '<img src="'.$image_path.'" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+          echo '<img src="..\assets\logo\butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
         }else{
-          echo ' <img src="../assets//logo//logo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+          echo ' <img src="..\assets\logo\butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
         }
 
       ?>
@@ -178,7 +212,7 @@ if(isset($_REQUEST['request'])){
 
     <div class="user-panel mt-3 pb-3 mb-3 d-flex">
         <div class="image">
-          <img src="../assets/dist/img/logo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
+          <img src="..\assets\logo\butinglogo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
         </div>
         <div class="info text-center">
           <a href="#" class="d-block text-bold">OFFICIAL</a>
@@ -207,13 +241,13 @@ if(isset($_REQUEST['request'])){
              
               <li class="nav-item">
                 <a href="allOfficial.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>List of Official</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="officialEndTerm.php" class="nav-link active">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Official End Term</p>
                 </a>
               </li>
@@ -230,19 +264,19 @@ if(isset($_REQUEST['request'])){
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="newResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>New Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="allResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>All Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="archiveResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Archive Residence</p>
                 </a>
               </li>
@@ -268,7 +302,7 @@ if(isset($_REQUEST['request'])){
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="usersResident.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Resident</p>
                 </a>
               </li>
@@ -670,14 +704,12 @@ if(isset($_REQUEST['request'])){
 
  
 
-  <!-- Main Footer -->
-  <footer class="main-footer">
-    <strong>Copyright &copy; <?php echo date("Y"); ?> - <?php echo date('Y', strtotime('+1 year'));  ?> </strong>
-    
-    <div class="float-right d-none d-sm-inline-block">
-    </div>
-  </footer>
-</div>
+ 
+    <footer class="main-footer" style="background-color: #3F5D81; color:white; text-align:left;">
+      <strong>
+        <center> © 2025 Barangay Buting</center>
+      </strong>
+
 <!-- ./wrapper -->
 
 

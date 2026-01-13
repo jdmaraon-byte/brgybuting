@@ -154,9 +154,9 @@ try{
                 <?php 
                 
                 if($row_barangay_information['image_path'] != '' || $row_barangay_information['image_path'] != null || !empty($row_barangay_information['image_path'])){
-                    echo '<img alt="barangay_logo" src="'.$row_barangay_information['image_path'].'" class="img-circle"  id="barangay_logo">';
+                    echo '<img alt="barangay_logo" src="../assets/logo/butinglogo.png" class="img-circle"  id="barangay_logo">';
                 }else{
-                  echo '<img alt="barangay_logo" src="../assets/logo/blank.png" class="img-circle"  id="barangay_logo">';
+                  echo '<img alt="barangay_logo" src="../assets/logo/butinglogo.png" class="img-circle"  id="barangay_logo">';
                 }
                 
                 ?>

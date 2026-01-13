@@ -139,9 +139,9 @@ fieldset {
                 <?php 
                 
                 if($row_barangay_information['image_path'] != '' || $row_barangay_information['image_path'] != null || !empty($row_barangay_information['image_path'])){
-                    echo '<img alt="barangay_logo" src="'.$row_barangay_information['image_path'].'" class="img-circle"  id="barangay_logo">';
+                    echo '<img alt="barangay_logo" src="../assets/logo/butinglogo.png" class="img-circle"  id="barangay_logo">';
                 }else{
-                  echo '<img alt="barangay_logo" src="../assets/logo/blank.png" class="img-circle"  id="barangay_logo">';
+                  echo '<img alt="barangay_logo" src="../assets/logo/butinglogo.png" class="img-circle"  id="barangay_logo">';
                 }
                 
                 ?>
@@ -149,7 +149,7 @@ fieldset {
               </td>
               <td class="text-center">
                 <div style="font-size:10pt;">
-                  Application for Authority proof that you are a resident of this barangay<br>
+                  Application for authority proof that you are a resident of this barangay<br>
                   <?= $row_barangay_information['barangay'].' '. $row_barangay_information['zone'].' '.$row_barangay_information['district'] ?><br>
                   <?= $row_barangay_information['address'];?>
                   <br>
@@ -431,8 +431,8 @@ fieldset {
         </div>
       </div>
       <div class="modal-footer">
-        <button type="button" id="closeModal" class="btn btn-secondary btn-flat elevation-5" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
-        <button type="submit" class="btn btn-primary btn-flat elevation-5"><i class="fas fa-edit"></i> EDIT DETAILS</button>
+        <button type="button" id="closeModal" class="btn btn-secondary btn-flat elevation-5" style="background-color: #3F5D81 ;" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
+        <button type="submit" class="btn btn-primary btn-flat elevation-5 bg-yellow"><i class="fas fa-edit"></i> EDIT DETAILS</button>
       </div>
 
       </form>

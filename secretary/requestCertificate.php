@@ -74,67 +74,82 @@ try{
   <style>
    
   
-   .dataTables_wrapper .dataTables_paginate .page-link {
-      
-      border: none;
-  }
-  .dataTables_wrapper .dataTables_paginate .page-item .page-link{
-      color: #fff ;
-      border-color: transparent;
-      
-      
+   
+    .content-wrapper {
+      background: transparent !important;
+      background-color: transparent !important;
+      min-height: 100vh;
+      margin-left: 250px;
+      /* keeps content aligned next to sidebar */
+      transition: margin-left 0.3s ease;
     }
- 
-  .dataTables_wrapper .dataTables_paginate .page-item.active .page-link{
-      color: #fff ;
+
+    .content-wrapper {
+      color: #ffffff;
+      /* or any color you like */
+    }
+
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: url("../assets/logo/butingbg.jpg") no-repeat center center fixed;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .main-sidebar {
+      background: rgba(0, 0, 0, 0.7) !important;
+      /* optional: semi-transparent sidebar */
+    }
+
+
+    .dataTables_wrapper .dataTables_paginate .page-link {
+
+      border: none;
+    }
+
+    .dataTables_wrapper .dataTables_paginate .page-item .page-link {
+      color: #fff;
+      border-color: transparent;
+
+
+    }
+
+    .dataTables_wrapper .dataTables_paginate .page-item.active .page-link {
+      color: #fff;
       border: transparent;
       background: none;
       font-weight: bold;
-      background-color: #000;
+      background-color: #CE8E15;
     }
-  .page-link:focus{
-    border-color:#CCC;
-    outline:0;
-    -webkit-box-shadow:none;
-    box-shadow:none;
-  }
 
-  .dataTables_length select{
-    border: 1px solid #fff;
-    border-top: none;
-    border-left: none;
-    border-right: none;
-    cursor: pointer;
-    color: #fff;
-
-  }
-  .dataTables_length span{
-    color: #fff;
-    font-weight: 500; 
-  }
-
-  .last:after{
-    display:none;
-    width: 70px;
-    background-color: black;
-    color: #fff;
-    text-align: center;
-    border-radius: 6px;
-    padding: 5px 0;
-    position: absolute;
-    font-size: 10px;
-    z-index: 1;
-    margin-left: -20px;
-  }
-    .last:hover:after{
-        display: block;
+    .page-link:focus {
+      border-color: #CCC;
+      outline: 0;
+      -webkit-box-shadow: none;
+      box-shadow: none;
     }
-    .last:after{
-        content: "Last Page";
-    } 
 
-    .first:after{
-      display:none;
+    .dataTables_length select {
+      border: 1px solid #fff;
+      border-top: none;
+      border-left: none;
+      border-right: none;
+      cursor: pointer;
+      color: #fff;
+
+    }
+
+    .dataTables_length span {
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .last:after {
+      display: none;
       width: 70px;
       background-color: black;
       color: #fff;
@@ -145,20 +160,18 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .first:hover:after{
-        display: block;
     }
-    .first:after{
-        content: "First Page";
-    } 
 
-    .last:after{
-        content: "Last Page";
-    } 
+    .last:hover:after {
+      display: block;
+    }
 
-    .next:after{
-      display:none;
+    .last:after {
+      content: "Last Page";
+    }
+
+    .first:after {
+      display: none;
       width: 70px;
       background-color: black;
       color: #fff;
@@ -169,16 +182,44 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .next:hover:after{
-        display: block;
     }
-    .next:after{
-        content: "Next Page";
-    } 
 
-    .previous:after{
-      display:none;
+    .first:hover:after {
+      display: block;
+    }
+
+    .first:after {
+      content: "First Page";
+    }
+
+    .last:after {
+      content: "Last Page";
+    }
+
+    .next:after {
+      display: none;
+      width: 70px;
+      background-color: black;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 5px 0;
+      position: absolute;
+      font-size: 10px;
+      z-index: 1;
+      margin-left: -20px;
+    }
+
+    .next:hover:after {
+      display: block;
+    }
+
+    .next:after {
+      content: "Next Page";
+    }
+
+    .previous:after {
+      display: none;
       width: 80px;
       background-color: black;
       color: #fff;
@@ -189,45 +230,51 @@ try{
       font-size: 10px;
       z-index: 1;
       margin-left: -20px;
-  }
-    .previous:hover:after{
-        display: block;
     }
-    .previous:after{
-        content: "Previous Page";
-    } 
-    .dataTables_info{
+
+    .previous:hover:after {
+      display: block;
+    }
+
+    .previous:after {
+      content: "Previous Page";
+    }
+
+    .dataTables_info {
       font-size: 13px;
       margin-top: 8px;
       font-weight: 500;
       color: #fff;
     }
-    .dataTables_scrollHeadInner, .table{ 
+
+    .dataTables_scrollHeadInner,
+    .table {
       table-layout: auto;
-     width: 100% !important; 
+      width: 100% !important;
     }
 
-  .select2-container--default .select2-selection--single{
-    background-color: transparent;
-    height: 38px;
-    
-    
-  }
-  .select2-container--default .select2-selection--single .select2-selection__rendered{
-    color: #fff;
-    
-  }
+    .select2-container--default .select2-selection--single {
+      background-color: transparent;
+      height: 38px;
 
- 
-#certificateTable{
-  width: 100% !important;
-}
 
-#certificateTable_filter{
+    }
+
+    .select2-container--default .select2-selection--single .select2-selection__rendered {
+      color: #fff;
+
+    }
+
+
+    #certificateTable {
+      width: 100% !important;
+    }
+
+    #certificateTable_filter {
       display: none;
     }
-
   </style>
+
  
  
 </head>
@@ -240,26 +287,17 @@ try{
   </div>
 
   <!-- Navbar -->
-  <nav class="main-header navbar navbar-expand navbar-dark">
+ <nav class="main-header navbar navbar-expand-md" style="background-color: #CE8E15;">
+      <!-- Left navbar links -->
     <!-- Left navbar links -->
     <ul class="navbar-nav">
       <li class="nav-item">
         <h5><a class="nav-link text-white" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a></h5>
       </li>
       <li class="nav-item d-none d-sm-inline-block" style="font-variant: small-caps;">
-        <h5 class="nav-link text-white" ><?= $barangay ?></h5>
+      
       </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $zone ?></h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" >-</h5>
-      </li>
-      <li class="nav-item d-none d-sm-inline-block">
-        <h5 class="nav-link text-white" ><?= $district ?></h5>
+      
       </li>
     </ul>
 
@@ -275,13 +313,13 @@ try{
           <a href="myProfile.php" class="dropdown-item">
             <!-- Message Start -->
             <div class="media">
-              <?php 
-                if($user_image != '' || $user_image != null || !empty($user_image)){
-                  echo '<img src="../assets/dist/img/'.$user_image.'" class="img-size-50 mr-3 img-circle alt="User Image">';
-                }else{
-                  echo '<img src="../assets/dist/img/image.png" class="img-size-50 mr-3 img-circle alt="User Image">';
+                <?php
+                if ($user_image != '' || $user_image != null || !empty($user_image)) {
+                  echo '<img src="../assets/logo/butinglogo.png" class="img-size-50 mr-3 img-circle alt="User Image">';
+                } else {
+                  echo '<img src="../assets/logo/butinglogo.png"" class="img-size-50 mr-3 img-circle alt="User Image">';
                 }
-              ?>
+                ?>
             
               <div class="media-body">
                 <h3 class="dropdown-item-title py-3">
@@ -299,20 +337,19 @@ try{
   </nav>
   <!-- /.navbar -->
 
-  <!-- Main Sidebar Container -->
   <aside class="main-sidebar sidebar-dark-primary elevation-4 sidebar-no-expand">
-    <!-- Brand Logo -->
-    <a href="#" class="brand-link text-center">
-    <?php 
-        if($image != '' || $image != null || !empty($image)){
-          echo '<img src="'.$image_path.'" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
-        }else{
-          echo ' <img src="../assets//logo//logo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+      <!-- Brand Logo -->
+      <a href="#" class="brand-link text-center">
+        <?php
+        if ($image != '' || $image != null || !empty($image)) {
+          echo '<img src=" ../assets/logo/butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
+        } else {
+          echo ' <img src=../assets/logo/butinglogo.png" id="logo_image" class="img-circle elevation-5 img-bordered-sm" alt="logo" style="width: 70%;">';
         }
 
-      ?>
-      <span class="brand-text font-weight-light"></span>
-    </a>
+        ?>
+        <span class="brand-text font-weight-light"></span>
+      </a>
 
     <!-- Sidebar -->
     <div class="sidebar">
@@ -320,7 +357,7 @@ try{
 
     <div class="user-panel mt-3 pb-3 mb-3 d-flex">
         <div class="image">
-          <img src="../assets/dist/img/logo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
+          <img src="../assets/logo/butinglogo.png" class="img-circle elevation-5 img-bordered-sm" alt="User Image">
         </div>
         <div class="info text-center">
           <a href="#" class="d-block text-bold">OFFICIAL</a>
@@ -349,13 +386,13 @@ try{
              
               <li class="nav-item">
                 <a href="allOfficial.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>List of Official</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="officialEndTerm.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Official End Term</p>
                 </a>
               </li>
@@ -372,19 +409,19 @@ try{
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="newResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>New Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="allResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>All Residence</p>
                 </a>
               </li>
               <li class="nav-item">
                 <a href="archiveResidence.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Archive Residence</p>
                 </a>
               </li>
@@ -410,7 +447,7 @@ try{
             <ul class="nav nav-treeview">
               <li class="nav-item">
                 <a href="usersResident.php" class="nav-link ">
-                  <i class="fas fa-circle nav-icon text-red"></i>
+                  <i class="fas fa-circle nav-icon text-yellow"></i>
                   <p>Resident</p>
                 </a>
               </li>
@@ -470,18 +507,18 @@ try{
                   </li>
                 </ul>
               </div>
-              <div class="card-body">
+               <div class="card-body" style="background-color: rgba(63, 93, 129, 1);">
                 <div class="tab-content" id="custom-tabs-one-tabContent">
                   <div class="tab-pane fade show active" id="certificate-tabs" role="tabpanel" aria-labelledby="certificate-tabs">
                       <div class="row">
                         <div class="col-sm-6">
                           <div class="input-group mb-3">
                             <div class="input-group-prepend">
-                              <span class="input-group-text bg-indigo">SEARCH</span>
+                              <span class="input-group-text bg-yellow">SEARCH</span>
                             </div>
                             <input type="text" class="form-control" id="searching" autocomplete="off">
                             <div class="input-group-append">
-                              <span class="input-group-text bg-red" id="reset" type="button"><i class="fas fa-undo"></i> RESET</span>
+                              <span class="input-group-text" style="background-color: #3F5D81;" id="reset" type="button"><i class="fas fa-undo"></i> RESET</span>
                             </div>
                           </div>
                         </div>
@@ -587,25 +624,11 @@ try{
  
 
   <!-- Main Footer -->
-  <footer class="main-footer">
-    <strong>Copyright &copy; <?php echo date("Y"); ?> - <?php echo date('Y', strtotime('+1 year'));  ?> </strong>
-    
-    <div class="float-right d-none d-sm-inline-block">
-      <?php  
-      
-      $date_today = date("Y-m-d");  
+ <footer class="main-footer" style="background-color: #3F5D81; color:white; text-align:left;">
+      <strong>
+        <center> © 2025 Barangay Buting</center>
+      </strong>
 
-      if('2021-14-11' > $date_today){
-        echo 'greater than';
-      }else{
-        echo 'less than';
-      }
-      
-      
-      ?>
-    </div>
-  </footer>
-</div>
 <!-- ./wrapper -->
 
 
@@ -730,7 +753,6 @@ try{
     $(document).on('click','.acceptStatus',function(){
 
       $("#show_status").html('');
-
       var residence_id = $(this).attr('id');
       var certificate_id = $(this).data('id');
 

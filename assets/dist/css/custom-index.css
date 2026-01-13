@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url("../../logo/butingbg.jpg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 54, 175, 0.3);
+    z-index: -1;
+}
+
+.hero-box {
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 40px;
+    text-align: center;
+    color: #fff;
+}
+
+.rightBar:hover {
+    border-bottom: 3px solid white;
+}
+
+#barangay_logo,
+.logo {
+    height: 150px;
+    width: auto;
+    max-width: 500px;
+}
+
+.btn-custom {
+    background-color: blue;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: #1438d6ff;
+    color: #fff;
+}
+
+.card {
+    background-color: #3F5D81;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+

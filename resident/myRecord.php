@@ -76,8 +76,27 @@ try{
   <link rel="stylesheet" href="../assets/plugins/select2/css/select2.min.css">
   <link rel="stylesheet" href="../assets/plugins/select2-bootstrap4-theme/select2-bootstrap4.min.css">
   <style>
+
+    .content-wrapper {
+      background: transparent !important;
+      background-color: transparent !important;
+      min-height: 100vh;
+      margin-left: 250px;
+      /* keeps content aligned next to sidebar */
+      transition: margin-left 0.3s ease;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: url("../assets/logo/butingbg.jpg") no-repeat center center fixed;
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center;
+      font-family: "Poppins", sans-serif;
+    }
     .rightBar:hover{
-      border-bottom: 3px solid red;
+      border-bottom: 3px solid white;
      
     }
     
@@ -270,10 +289,10 @@ width: 100%;
 <div class="wrapper  p-0 maring-0 bg-transparent" >
 
   <!-- Navbar -->
-  <nav class="main-header navbar navbar-expand-md " style="background-color: #0037af">
+ <nav class="main-header navbar navbar-expand-md " style="background-color: #CE8E15">
     <div class="container">
       <a href="#" class="navbar-brand">
-        <img src="../assets/dist/img/<?= $image  ?>" alt="logo" class="brand-image img-circle " >
+        <img src="../assets/logo/butinglogo.png" alt="logo" class="brand-image img-circle " >
         <span class="brand-text  text-white"  style="font-weight: 700">  <?= $barangay ?> <?= $zone ?>, <?= $district ?></span>
       </a>
 
@@ -293,13 +312,13 @@ width: 100%;
       <!-- Right navbar links -->
       <ul class="order-1 order-md-3 navbar-nav navbar-no-expand ml-auto " >
           <li class="nav-item">
-            <a href="dashboard.php" class="nav-link text-white rightBar" ><i class="fas fa-home"></i> DASHOBARD</a>
+            <a href="dashboard.php" class="nav-link text-white rightBar" ><i class="fas fa-home"></i> <b> DASHBOARD </b></a>
           </li>
           <li class="nav-item">
-            <a href="profile.php" class="nav-link text-white rightBar" style="text-transform:uppercase;"><i class="fas fa-user-alt"></i> <?= $last_name_user ?>-<?= $user_id ?></a>
+            <a href="profile.php" class="nav-link text-white rightBar" style="text-transform:uppercase;"><i class="fas fa-user-alt"></i> <b> <?= $last_name_user ?>-<?= $user_id ?></a> </b>
           </li>
           <li class="nav-item">
-            <a href="../logout.php" class="nav-link text-white rightBar" style="text-transform:uppercase;"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            <a href="../logout.php" class="nav-link text-white rightBar" style="text-transform:uppercase;"><i class="fas fa-sign-out-alt"></i> <b>Logout</a> </b>
           </li>
       </ul>
     </div>
@@ -322,13 +341,14 @@ width: 100%;
 
     <div class="container-fluid pt-5">
           <input type="hidden" value="<?=$user_id; ?>" id="edit_residence_id">
-        <div class="card mt-5" style="border: 10px solid rgba(0,54,175,.75); border-radius: 0;">
-            <div class="card-header">
+        <div class="card mt-5" style="border: 10px solid rgba(206, 142, 21, 1); border-radius: 0;">
+            <div class="card-header ">
               <div class="card-title">
                 <h4>Record List</h4>
               </div>
             </div>
-          <div class="card-body">
+         <div class="card-body" style="background-color: #3F5D81;">
+
         
             <table class="table table-striped table-hover" id="myRecordTable" >
               <thead>
@@ -350,29 +370,22 @@ width: 100%;
         </div>
           
       </div><!--/. container-fluid -->
-    
-
-
-     
-          
-               
-      
-     
+  
+  </section>    
     </div>
     <!-- /.content -->
   </div>
   <!-- /.content-wrapper -->
-  
  
+<footer class="main-footer" style="background-color: #3F5D81; color:white; text-align:left;">
+     <strong> <center> © 2025 Barangay Buting</center></strong> 
+   
+     
 
- 
-  <footer class="main-footer text-white" style="background-color: #0037af">
-    <div class="float-right d-none d-sm-block">
-    
+      <div class="float-right d-none d-sm-inline-block">
+      </div>
+    </footer>
     </div>
-  <i class="fas fa-map-marker-alt"></i> <?= $postal_address ?> 
-  </footer>
- 
 
 
 </div>

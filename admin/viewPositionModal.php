@@ -33,7 +33,7 @@ try{
   <div class="modal-dialog" role="document">
     <div class="modal-content">
     <form id="editPositionForm" method="post">  
-      <div class="modal-body">
+      <div class="modal-body bg-white">
         <div class="container-fluid">
          <div class="row">
            <div class="col-sm-12">
@@ -42,28 +42,28 @@ try{
            <div class="col-sm-12">
              <div class="form-group">
                <label>Position</label>
-               <input type="text" name="edit_position" id="edit_position" class="form-control text-uppercase" value="<?= $row_view_position['position'] ?>">
+               <input type="text" name="edit_position" id="edit_position" class="form-control text-uppercase bg-white" value="<?= $row_view_position['position'] ?>">
                
              </div>
            </div>
            <div class="col-sm-12">
              <div class="form-group">
                <label>Limit</label>
-               <input type="text"   maxlength="2" name="edit_limit" id="edit_limit" class="form-control" value="<?= $row_view_position['position_limit'] ?>">
+               <input type="text"   maxlength="2" name="edit_limit" id="edit_limit" class="form-control bg-white" value="<?= $row_view_position['position_limit'] ?>">
              </div>
            </div>
            <div class="col-sm-12">
              <div class="form-group">
                 <label>Description</label>
-                <textarea class="form-control" name="edit_description" id="edit_description" rows="3"><?= $row_view_position['position_description'] ?></textarea>
+                <textarea class="form-control bg-white" name="edit_description" id="edit_description" rows="3"><?= $row_view_position['position_description'] ?></textarea>
               </div>
            </div>
          </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <button type="button" class="btn bg-black btn-flat px-3 elevation-5" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
-        <button type="submit" class="btn btn-success px-3 btn-flat elevation-5"><i class="fas fa-edit"></i> EDIT</button>
+      <div class="modal-footer bg-indigo">
+        <button type="button" class="btn bg-black btn-flat px-3 elevation-5" style="background-color: #3F5D81 ;" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
+        <button type="submit" class="btn btn-success px-3 btn-flat elevation-5 bg-yellow"><i class="fas fa-edit"></i> EDIT</button>
       </div>
 
       </form>   

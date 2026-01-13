@@ -17,7 +17,7 @@ try{
 
     
     if($row_barangay_information['image'] != '' || $row_barangay_information['image'] != null){
-       $image = '<img src="'.$row_barangay_information['image_path'].'" class="img-circle" id="barangay_logo" alt="logo">';
+       $image = '<img src="../assets/logo/butinglogo.png" class="img-circle" id="barangay_logo" alt="logo">';
     }else{
       $image = '<img src="../assets/logo/black.png" class="img-circle" id="barangay_logo" alt="logo">';
     }
@@ -138,7 +138,7 @@ try{
       width:auto;
       max-width:500px;
     }
-    #maynila{
+    #pasig{
       height: 200px;
       width:auto;
       max-width:500px;
@@ -200,11 +200,11 @@ if($count_official != 0){
                  OFFICE OF THE BARANGAY CHAIRMAN
   </div>
   <div >
-  <img src="../assets/logo/maynila.png" class="img-circle" id="maynila" alt="logo">
+  <img src="../assets/logo/Pasig_Logo.png" class="img-circle" id="pasig" alt="logo">
   </div>
 </div>
 
-<hr style="height: 10px; background-color: skyblue;">
+<hr style="height: 10px; background-color: #CE8E15;">
     <br>
     <br>
   
@@ -226,7 +226,7 @@ if($count_official != 0){
     <p class="pl-5 ml-5" style="font-size:20pt; padding: 0; margin: 0;">This certification is being issued upon the request of the person </p>
     <p class="pl-5"  style="font-size:20pt; ">mentioned above for <b><?= strtoupper($row['purpose']) ?>.</b></p>
 
-    <p class="pl-5 ml-5" style="font-size:20pt; padding: 0; margin: 0;">Done in the City of Manila this <b><u> <?= '_'.$today .'_' ?> </u> day of <?= $month ?>, <u><?= $year?></u>.<b>  </p>
+    <p class="pl-5 ml-5" style="font-size:20pt; padding: 0; margin: 0;">Done in the City of Pasig this <b><u> <?= '_'.$today .'_' ?> </u> day of <?= $month ?>, <u><?= $year?></u>.<b>  </p>
     <br>
     
     <div class="d-flex justify-content-around">

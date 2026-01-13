@@ -31,6 +31,23 @@ if(isset($_REQUEST['user_id'])){
       width:auto;
       max-width:500px;
     }
+    .form-control,
+input,
+textarea,
+select {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    border: 1px solid #ccc;
+}
+
+.form-control:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+}
+
 </style>
 
 
@@ -40,13 +57,13 @@ if(isset($_REQUEST['user_id'])){
     <div class="modal-content">
       <form id="editUserAdministratorForm" method="post" enctype="multipart/form-data" autocomplete="off">
 
-        <div class="modal-header">
+        <div class="modal-header bg-indigo">
             <h5 class="modal-title">Administrator</h5>
               <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
               </button>
           </div>
-      <div class="modal-body">
+      <div class="modal-body bg-white">
         <div class="container-fluid">
           <div class="row">
             <div class="col-sm-12">
@@ -67,14 +84,14 @@ if(isset($_REQUEST['user_id'])){
                 <input type="file" id="edit_image" name="edit_image" style="display: none;">
               </div>
             <div class="col-sm-12">
-               <div class="form-group">
+               <div class="form-group"> 
                  <label>First Name</label>
                  <input type="text" name="edit_first_name" id="edit_first_name" class="form-control" value="<?= $row['first_name'] ?>">
                   <input type="hidden" id="edit_first_name_check" value="false">
                </div>
             </div>
             <div class="col-sm-12">
-               <div class="form-group">
+               <div class="form-group>
                  <label>Middle Name</label>
                  <input type="text" name="edit_middle_name" id="edit_middle_name" class="form-control" value="<?= $row['middle_name'] ?>">
                  <input type="hidden" id="edit_middle_name_check" value="false">
@@ -111,9 +128,9 @@ if(isset($_REQUEST['user_id'])){
           </div>
         </div>
       </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary elevation-5 px-3 btn-flat" data-dismiss="modal"><i class="fas fa-times  "></i> CLOSE</button>
-        <button type="submit" class="btn btn-success elevation-5 px-3 btn-flat"><i class="fas fa-save"></i> UPDATE</button>
+      <div class="modal-footer bg-white">
+        <button type="button" class="btn btn-secondary elevation-5 px-3 btn-flat" style="background-color: #3F5D81;" data-dismiss="modal"><i class="fas fa-times  "></i> CLOSE</button>
+        <button type="submit" class="btn btn-success elevation-5 px-3 btn-flat bg-yellow"><i class="fas fa-save"></i> UPDATE</button>
       </div>
 
       </form>

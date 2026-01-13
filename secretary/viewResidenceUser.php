@@ -46,7 +46,7 @@ try{
     <div class="modal-content">
       <form id="editUserForm" method="post">
 
-        <div class="modal-header">
+        <div class="modal-header bg-indigo">
             <h5 class="modal-title">User Info</h5>
               <button type="button" class="close" data-dismiss="modal" aria-label="Close">
                 <span aria-hidden="true">&times;</span>
@@ -118,8 +118,8 @@ try{
         </div>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn bg-black btn-flat elevation-5 px-3" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
-        <button type="submit" class="btn btn-success btn-flat elevation-5 px-3"><i class="fas fa-edit"></i> EDIT USER</button>
+        <button type="button" class="btn bg-black btn-flat elevation-5 px-3" style="background-color: #3F5D81;" data-dismiss="modal"><i class="fas fa-times"></i> CLOSE</button>
+        <button type="submit" class="btn btn-success bg-yellow elevation-5 px-3"><i class="fas fa-edit"></i> EDIT USER</button>
       </div>
 
       </form>
